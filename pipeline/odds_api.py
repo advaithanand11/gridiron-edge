@@ -109,3 +109,109 @@ def get_shopping():
         return shop(ev), f"Line shopping on: {len(ev)} games, requests left this month: {remaining}"
     except Exception as e:
         return None, f"Odds API error: {e}"
+
+
+# --------------------------------------------------------------------- every game-level market, for the parlay builder
+BASE_MARKETS = "h2h,spreads,totals"                                    # 1 request per market per region
+EXTRA_MARKETS = "alternate_spreads,alternate_totals,team_totals,alternate_team_totals"   # per game, region us only
+EXTRA_EVERY_DAYS = 6                     # alternate lines + team totals at most once a week (~4 requests per game)
+RESERVE = 60                             # never let extras push the monthly allowance below this
+USAGE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "odds_usage.json")
+MARKET_KIND = {"h2h": "ml", "spreads": "spread", "alternate_spreads": "spread", "totals": "total",
+               "alternate_totals": "total", "team_totals": "team_total", "alternate_team_totals": "team_total"}
+
+
+def _rows(ev, bookmakers):
+    home, away = NAME_TO_ABBR.get(ev.get("home_team")), NAME_TO_ABBR.get(ev.get("away_team"))
+    out = []
+    if not home or not away:
+        return out
+    for bk in bookmakers:
+        for mk in bk.get("markets", []):
+            kind = MARKET_KIND.get(mk.get("key"))
+            if not kind:
+                continue
+            for o in mk.get("outcomes", []):
+                price = o.get("price")
+                if price is None:
+                    continue
+                name = o.get("name")
+                if kind in ("ml", "spread"):
+                    team = NAME_TO_ABBR.get(name)
+                    if team not in (home, away):
+                        continue
+                    side, line = team, (o.get("point") if kind == "spread" else None)
+                elif kind == "total":
+                    team, side, line = "", name, o.get("point")
+                else:
+                    team = NAME_TO_ABBR.get(o.get("description"))
+                    if team not in (home, away):
+                        continue
+                    side, line = name, o.get("point")
+                if kind != "ml" and line is None:
+                    continue
+                out.append({"venue": bk["title"], "away": away, "home": home, "market": kind, "team": team,
+                            "side": side, "line": line, "dec": _dec(price), "note": f"{int(price):+d}"})
+    return out
+
+
+def _usage():
+    try:
+        return json.load(open(USAGE))
+    except Exception:
+        return {}
+
+
+def all_quotes(games=None, extras="auto"):
+    """
+    Every sportsbook price for ML, spread, total and team total (main + alternate lines).
+    games: iterable of (away, home) to limit the per-game requests; extras: "auto" (weekly budget), "always", "never".
+    Returns (list of rows, status text).
+    """
+    import requests
+    from datetime import datetime, timezone
+    key = api_key()
+    if not key:
+        return [], "no ODDS_API_KEY set"
+    r = requests.get(URL, params={"apiKey": key, "regions": "us,us2", "markets": BASE_MARKETS, "oddsFormat": "american"},
+                     timeout=30)
+    r.raise_for_status()
+    events, remaining = r.json(), int(r.headers.get("x-requests-remaining") or 0)
+    rows = [x for ev in events for x in _rows(ev, ev.get("bookmakers", []))]
+    want = {tuple(g) for g in games} if games is not None else None
+    now = datetime.now(timezone.utc)
+    todo = [ev for ev in events
+            if (want is None or (NAME_TO_ABBR.get(ev.get("away_team")), NAME_TO_ABBR.get(ev.get("home_team"))) in want)
+            and datetime.fromisoformat(ev["commence_time"].replace("Z", "+00:00")) > now]
+    use = _usage()
+    last = use.get("extras_last")
+    due = last is None or (now - datetime.fromisoformat(last)).days >= EXTRA_EVERY_DAYS
+    cost = 4 * len(todo)
+    do_extra = todo and extras != "never" and (extras == "always" or due) and remaining - cost >= RESERVE
+    got = 0
+    if do_extra:
+        for ev in todo:
+            try:
+                e = requests.get(f"https://api.the-odds-api.com/v4/sports/americanfootball_nfl/events/{ev['id']}/odds",
+                                 params={"apiKey": key, "regions": "us", "markets": EXTRA_MARKETS, "oddsFormat": "american"},
+                                 timeout=30)
+                e.raise_for_status()
+                rows += _rows(ev, e.json().get("bookmakers", []))
+                remaining = int(e.headers.get("x-requests-remaining") or remaining)
+                got += 1
+            except Exception as ex:
+                print(f"  ! extra markets for {ev.get('away_team')} at {ev.get('home_team')}: {ex}")
+        json.dump({**use, "extras_last": now.isoformat(), "remaining": remaining}, open(USAGE, "w"), indent=1)
+    else:
+        json.dump({**use, "remaining": remaining}, open(USAGE, "w"), indent=1)
+    if do_extra:
+        why = f"alternate lines + team totals for {got} games"
+    elif not todo:
+        why = "alternate lines + team totals skipped (no open games)"
+    elif extras == "never":
+        why = "alternate lines + team totals skipped (turned off)"
+    elif not due:
+        why = f"alternate lines + team totals skipped (fetched once every {EXTRA_EVERY_DAYS} days to stay in the free plan)"
+    else:
+        why = "alternate lines + team totals skipped (would use too much of this month's allowance)"
+    return rows, f"{len(rows)} prices from {len({x['venue'] for x in rows})} books; {why}; {remaining} requests left this month"

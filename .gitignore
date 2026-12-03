@@ -1,7 +1,9 @@
+raw/
 __pycache__/
 *.pyc
+data/features.csv
+data/features_hl*.parquet
+data/team_game_metrics.csv
 .DS_Store
-# Raw nflverse downloads (~300 MB) are rebuilt by build_data.py
-raw/
-# Local Odds API key file - never commit
 odds_api_key.txt
+data/practice.db

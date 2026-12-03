@@ -1,0 +1,2221 @@
+{
+ "2016-2026": [
+  {
+   "threshold": 0.5,
+   "bets": 2896,
+   "wins": 1924,
+   "win_rate": 0.6644,
+   "avg_needed": 0.6843,
+   "profit": -800.7799,
+   "roi": -0.0277
+  },
+  {
+   "threshold": 0.51,
+   "bets": 2851,
+   "wins": 1902,
+   "win_rate": 0.6671,
+   "avg_needed": 0.6869,
+   "profit": -773.1555,
+   "roi": -0.0271
+  },
+  {
+   "threshold": 0.52,
+   "bets": 2780,
+   "wins": 1868,
+   "win_rate": 0.6719,
+   "avg_needed": 0.6908,
+   "profit": -700.7935,
+   "roi": -0.0252
+  },
+  {
+   "threshold": 0.53,
+   "bets": 2698,
+   "wins": 1825,
+   "win_rate": 0.6764,
+   "avg_needed": 0.6954,
+   "profit": -674.7258,
+   "roi": -0.025
+  },
+  {
+   "threshold": 0.54,
+   "bets": 2605,
+   "wins": 1778,
+   "win_rate": 0.6825,
+   "avg_needed": 0.7006,
+   "profit": -607.5919,
+   "roi": -0.0233
+  },
+  {
+   "threshold": 0.55,
+   "bets": 2525,
+   "wins": 1732,
+   "win_rate": 0.6859,
+   "avg_needed": 0.705,
+   "profit": -638.3975,
+   "roi": -0.0253
+  },
+  {
+   "threshold": 0.56,
+   "bets": 2435,
+   "wins": 1688,
+   "win_rate": 0.6932,
+   "avg_needed": 0.71,
+   "profit": -520.9717,
+   "roi": -0.0214
+  },
+  {
+   "threshold": 0.57,
+   "bets": 2329,
+   "wins": 1629,
+   "win_rate": 0.6994,
+   "avg_needed": 0.7158,
+   "profit": -475.2969,
+   "roi": -0.0204
+  },
+  {
+   "threshold": 0.58,
+   "bets": 2209,
+   "wins": 1553,
+   "win_rate": 0.703,
+   "avg_needed": 0.7225,
+   "profit": -556.4954,
+   "roi": -0.0252
+  },
+  {
+   "threshold": 0.59,
+   "bets": 2105,
+   "wins": 1491,
+   "win_rate": 0.7083,
+   "avg_needed": 0.7284,
+   "profit": -563.4193,
+   "roi": -0.0268
+  },
+  {
+   "threshold": 0.6,
+   "bets": 1974,
+   "wins": 1411,
+   "win_rate": 0.7148,
+   "avg_needed": 0.7359,
+   "profit": -554.0618,
+   "roi": -0.0281
+  },
+  {
+   "threshold": 0.61,
+   "bets": 1863,
+   "wins": 1345,
+   "win_rate": 0.722,
+   "avg_needed": 0.7425,
+   "profit": -497.6118,
+   "roi": -0.0267
+  },
+  {
+   "threshold": 0.62,
+   "bets": 1766,
+   "wins": 1294,
+   "win_rate": 0.7327,
+   "avg_needed": 0.7484,
+   "profit": -351.2288,
+   "roi": -0.0199
+  },
+  {
+   "threshold": 0.63,
+   "bets": 1661,
+   "wins": 1231,
+   "win_rate": 0.7411,
+   "avg_needed": 0.7551,
+   "profit": -282.1557,
+   "roi": -0.017
+  },
+  {
+   "threshold": 0.64,
+   "bets": 1518,
+   "wins": 1133,
+   "win_rate": 0.7464,
+   "avg_needed": 0.7645,
+   "profit": -346.8103,
+   "roi": -0.0228
+  },
+  {
+   "threshold": 0.65,
+   "bets": 1428,
+   "wins": 1086,
+   "win_rate": 0.7605,
+   "avg_needed": 0.7708,
+   "profit": -152.8627,
+   "roi": -0.0107
+  },
+  {
+   "threshold": 0.66,
+   "bets": 1364,
+   "wins": 1051,
+   "win_rate": 0.7705,
+   "avg_needed": 0.7751,
+   "profit": -29.6358,
+   "roi": -0.0022
+  },
+  {
+   "threshold": 0.67,
+   "bets": 1283,
+   "wins": 993,
+   "win_rate": 0.774,
+   "avg_needed": 0.7806,
+   "profit": -61.4571,
+   "roi": -0.0048
+  },
+  {
+   "threshold": 0.68,
+   "bets": 1203,
+   "wins": 935,
+   "win_rate": 0.7772,
+   "avg_needed": 0.7863,
+   "profit": -95.8429,
+   "roi": -0.008
+  },
+  {
+   "threshold": 0.69,
+   "bets": 1098,
+   "wins": 863,
+   "win_rate": 0.786,
+   "avg_needed": 0.794,
+   "profit": -76.298,
+   "roi": -0.0069
+  },
+  {
+   "threshold": 0.7,
+   "bets": 1006,
+   "wins": 801,
+   "win_rate": 0.7962,
+   "avg_needed": 0.8011,
+   "profit": -21.992,
+   "roi": -0.0022
+  },
+  {
+   "threshold": 0.71,
+   "bets": 927,
+   "wins": 744,
+   "win_rate": 0.8026,
+   "avg_needed": 0.8073,
+   "profit": -14.3144,
+   "roi": -0.0015
+  },
+  {
+   "threshold": 0.72,
+   "bets": 844,
+   "wins": 677,
+   "win_rate": 0.8021,
+   "avg_needed": 0.8141,
+   "profit": -91.1927,
+   "roi": -0.0108
+  },
+  {
+   "threshold": 0.73,
+   "bets": 785,
+   "wins": 630,
+   "win_rate": 0.8025,
+   "avg_needed": 0.8191,
+   "profit": -139.6255,
+   "roi": -0.0178
+  },
+  {
+   "threshold": 0.74,
+   "bets": 708,
+   "wins": 573,
+   "win_rate": 0.8093,
+   "avg_needed": 0.8258,
+   "profit": -123.1933,
+   "roi": -0.0174
+  },
+  {
+   "threshold": 0.75,
+   "bets": 607,
+   "wins": 497,
+   "win_rate": 0.8188,
+   "avg_needed": 0.8353,
+   "profit": -111.7417,
+   "roi": -0.0184
+  },
+  {
+   "threshold": 0.76,
+   "bets": 538,
+   "wins": 445,
+   "win_rate": 0.8271,
+   "avg_needed": 0.8424,
+   "profit": -99.3011,
+   "roi": -0.0185
+  },
+  {
+   "threshold": 0.77,
+   "bets": 478,
+   "wins": 397,
+   "win_rate": 0.8305,
+   "avg_needed": 0.849,
+   "profit": -107.2001,
+   "roi": -0.0224
+  },
+  {
+   "threshold": 0.78,
+   "bets": 404,
+   "wins": 345,
+   "win_rate": 0.854,
+   "avg_needed": 0.8581,
+   "profit": -18.0753,
+   "roi": -0.0045
+  },
+  {
+   "threshold": 0.79,
+   "bets": 339,
+   "wins": 289,
+   "win_rate": 0.8525,
+   "avg_needed": 0.8672,
+   "profit": -59.5709,
+   "roi": -0.0176
+  },
+  {
+   "threshold": 0.8,
+   "bets": 269,
+   "wins": 231,
+   "win_rate": 0.8587,
+   "avg_needed": 0.8789,
+   "profit": -64.7299,
+   "roi": -0.0241
+  },
+  {
+   "threshold": 0.81,
+   "bets": 230,
+   "wins": 203,
+   "win_rate": 0.8826,
+   "avg_needed": 0.8869,
+   "profit": -11.2938,
+   "roi": -0.0049
+  },
+  {
+   "threshold": 0.82,
+   "bets": 201,
+   "wins": 180,
+   "win_rate": 0.8955,
+   "avg_needed": 0.8933,
+   "profit": 5.7397,
+   "roi": 0.0029
+  },
+  {
+   "threshold": 0.83,
+   "bets": 185,
+   "wins": 166,
+   "win_rate": 0.8973,
+   "avg_needed": 0.8966,
+   "profit": 1.784,
+   "roi": 0.001
+  },
+  {
+   "threshold": 0.84,
+   "bets": 158,
+   "wins": 144,
+   "win_rate": 0.9114,
+   "avg_needed": 0.9023,
+   "profit": 16.5708,
+   "roi": 0.0105
+  },
+  {
+   "threshold": 0.85,
+   "bets": 133,
+   "wins": 121,
+   "win_rate": 0.9098,
+   "avg_needed": 0.9075,
+   "profit": 3.5159,
+   "roi": 0.0026
+  },
+  {
+   "threshold": 0.86,
+   "bets": 108,
+   "wins": 99,
+   "win_rate": 0.9167,
+   "avg_needed": 0.9127,
+   "profit": 5.0961,
+   "roi": 0.0047
+  },
+  {
+   "threshold": 0.87,
+   "bets": 75,
+   "wins": 68,
+   "win_rate": 0.9067,
+   "avg_needed": 0.9207,
+   "profit": -11.5106,
+   "roi": -0.0153
+  },
+  {
+   "threshold": 0.88,
+   "bets": 51,
+   "wins": 47,
+   "win_rate": 0.9216,
+   "avg_needed": 0.9274,
+   "profit": -3.2162,
+   "roi": -0.0063
+  },
+  {
+   "threshold": 0.89,
+   "bets": 30,
+   "wins": 28,
+   "win_rate": 0.9333,
+   "avg_needed": 0.9356,
+   "profit": -0.7462,
+   "roi": -0.0025
+  },
+  {
+   "threshold": 0.9,
+   "bets": 19,
+   "wins": 18,
+   "win_rate": 0.9474,
+   "avg_needed": 0.9415,
+   "profit": 1.2022,
+   "roi": 0.0063
+  },
+  {
+   "threshold": 0.91,
+   "bets": 9,
+   "wins": 9,
+   "win_rate": 1.0,
+   "avg_needed": 0.9498,
+   "profit": 4.7603,
+   "roi": 0.0529
+  },
+  {
+   "threshold": 0.92,
+   "bets": 5,
+   "wins": 5,
+   "win_rate": 1.0,
+   "avg_needed": 0.9543,
+   "profit": 2.3952,
+   "roi": 0.0479
+  },
+  {
+   "threshold": 0.93,
+   "bets": 1,
+   "wins": 1,
+   "win_rate": 1.0,
+   "avg_needed": 0.9621,
+   "profit": 0.3937,
+   "roi": 0.0394
+  },
+  {
+   "threshold": 0.94,
+   "bets": 0,
+   "wins": 0,
+   "win_rate": NaN,
+   "avg_needed": NaN,
+   "profit": 0.0,
+   "roi": NaN
+  },
+  {
+   "threshold": 0.95,
+   "bets": 0,
+   "wins": 0,
+   "win_rate": NaN,
+   "avg_needed": NaN,
+   "profit": 0.0,
+   "roi": NaN
+  }
+ ],
+ "2025": [
+  {
+   "threshold": 0.5,
+   "bets": 284,
+   "wins": 187,
+   "win_rate": 0.6585,
+   "avg_needed": 0.6991,
+   "profit": -158.9835,
+   "roi": -0.056
+  },
+  {
+   "threshold": 0.51,
+   "bets": 281,
+   "wins": 185,
+   "win_rate": 0.6584,
+   "avg_needed": 0.7009,
+   "profit": -166.8407,
+   "roi": -0.0594
+  },
+  {
+   "threshold": 0.52,
+   "bets": 273,
+   "wins": 181,
+   "win_rate": 0.663,
+   "avg_needed": 0.7057,
+   "profit": -161.4022,
+   "roi": -0.0591
+  },
+  {
+   "threshold": 0.53,
+   "bets": 260,
+   "wins": 174,
+   "win_rate": 0.6692,
+   "avg_needed": 0.7137,
+   "profit": -159.4623,
+   "roi": -0.0613
+  },
+  {
+   "threshold": 0.54,
+   "bets": 252,
+   "wins": 170,
+   "win_rate": 0.6746,
+   "avg_needed": 0.7187,
+   "profit": -151.4623,
+   "roi": -0.0601
+  },
+  {
+   "threshold": 0.55,
+   "bets": 248,
+   "wins": 169,
+   "win_rate": 0.6815,
+   "avg_needed": 0.7211,
+   "profit": -129.1546,
+   "roi": -0.0521
+  },
+  {
+   "threshold": 0.56,
+   "bets": 241,
+   "wins": 167,
+   "win_rate": 0.6929,
+   "avg_needed": 0.7254,
+   "profit": -93.9694,
+   "roi": -0.039
+  },
+  {
+   "threshold": 0.57,
+   "bets": 236,
+   "wins": 163,
+   "win_rate": 0.6907,
+   "avg_needed": 0.7283,
+   "profit": -112.1384,
+   "roi": -0.0475
+  },
+  {
+   "threshold": 0.58,
+   "bets": 218,
+   "wins": 151,
+   "win_rate": 0.6927,
+   "avg_needed": 0.7392,
+   "profit": -133.2195,
+   "roi": -0.0611
+  },
+  {
+   "threshold": 0.59,
+   "bets": 204,
+   "wins": 142,
+   "win_rate": 0.6961,
+   "avg_needed": 0.7482,
+   "profit": -141.284,
+   "roi": -0.0693
+  },
+  {
+   "threshold": 0.6,
+   "bets": 190,
+   "wins": 132,
+   "win_rate": 0.6947,
+   "avg_needed": 0.7576,
+   "profit": -162.2687,
+   "roi": -0.0854
+  },
+  {
+   "threshold": 0.61,
+   "bets": 181,
+   "wins": 129,
+   "win_rate": 0.7127,
+   "avg_needed": 0.7637,
+   "profit": -119.5796,
+   "roi": -0.0661
+  },
+  {
+   "threshold": 0.62,
+   "bets": 175,
+   "wins": 128,
+   "win_rate": 0.7314,
+   "avg_needed": 0.7679,
+   "profit": -75.1352,
+   "roi": -0.0429
+  },
+  {
+   "threshold": 0.63,
+   "bets": 167,
+   "wins": 124,
+   "win_rate": 0.7425,
+   "avg_needed": 0.7736,
+   "profit": -56.7568,
+   "roi": -0.034
+  },
+  {
+   "threshold": 0.64,
+   "bets": 153,
+   "wins": 112,
+   "win_rate": 0.732,
+   "avg_needed": 0.7839,
+   "profit": -98.3099,
+   "roi": -0.0643
+  },
+  {
+   "threshold": 0.65,
+   "bets": 143,
+   "wins": 105,
+   "win_rate": 0.7343,
+   "avg_needed": 0.7917,
+   "profit": -102.4562,
+   "roi": -0.0716
+  },
+  {
+   "threshold": 0.66,
+   "bets": 136,
+   "wins": 102,
+   "win_rate": 0.75,
+   "avg_needed": 0.7971,
+   "profit": -76.2177,
+   "roi": -0.056
+  },
+  {
+   "threshold": 0.67,
+   "bets": 129,
+   "wins": 98,
+   "win_rate": 0.7597,
+   "avg_needed": 0.8028,
+   "profit": -63.8988,
+   "roi": -0.0495
+  },
+  {
+   "threshold": 0.68,
+   "bets": 126,
+   "wins": 95,
+   "win_rate": 0.754,
+   "avg_needed": 0.8051,
+   "profit": -76.5039,
+   "roi": -0.0607
+  },
+  {
+   "threshold": 0.69,
+   "bets": 115,
+   "wins": 88,
+   "win_rate": 0.7652,
+   "avg_needed": 0.814,
+   "profit": -64.6671,
+   "roi": -0.0562
+  },
+  {
+   "threshold": 0.7,
+   "bets": 106,
+   "wins": 85,
+   "win_rate": 0.8019,
+   "avg_needed": 0.8217,
+   "profit": -16.0903,
+   "roi": -0.0152
+  },
+  {
+   "threshold": 0.71,
+   "bets": 96,
+   "wins": 78,
+   "win_rate": 0.8125,
+   "avg_needed": 0.8308,
+   "profit": -11.4132,
+   "roi": -0.0119
+  },
+  {
+   "threshold": 0.72,
+   "bets": 91,
+   "wins": 73,
+   "win_rate": 0.8022,
+   "avg_needed": 0.8355,
+   "profit": -28.4694,
+   "roi": -0.0313
+  },
+  {
+   "threshold": 0.73,
+   "bets": 85,
+   "wins": 67,
+   "win_rate": 0.7882,
+   "avg_needed": 0.8412,
+   "profit": -47.9829,
+   "roi": -0.0565
+  },
+  {
+   "threshold": 0.74,
+   "bets": 84,
+   "wins": 66,
+   "win_rate": 0.7857,
+   "avg_needed": 0.8421,
+   "profit": -51.0598,
+   "roi": -0.0608
+  },
+  {
+   "threshold": 0.75,
+   "bets": 76,
+   "wins": 61,
+   "win_rate": 0.8026,
+   "avg_needed": 0.849,
+   "profit": -45.4319,
+   "roi": -0.0598
+  },
+  {
+   "threshold": 0.76,
+   "bets": 67,
+   "wins": 55,
+   "win_rate": 0.8209,
+   "avg_needed": 0.8571,
+   "profit": -31.5079,
+   "roi": -0.047
+  },
+  {
+   "threshold": 0.77,
+   "bets": 58,
+   "wins": 48,
+   "win_rate": 0.8276,
+   "avg_needed": 0.8665,
+   "profit": -29.4293,
+   "roi": -0.0507
+  },
+  {
+   "threshold": 0.78,
+   "bets": 53,
+   "wins": 46,
+   "win_rate": 0.8679,
+   "avg_needed": 0.8719,
+   "profit": -4.1352,
+   "roi": -0.0078
+  },
+  {
+   "threshold": 0.79,
+   "bets": 44,
+   "wins": 40,
+   "win_rate": 0.9091,
+   "avg_needed": 0.883,
+   "profit": 12.4532,
+   "roi": 0.0283
+  },
+  {
+   "threshold": 0.8,
+   "bets": 37,
+   "wins": 34,
+   "win_rate": 0.9189,
+   "avg_needed": 0.8934,
+   "profit": 10.0702,
+   "roi": 0.0272
+  },
+  {
+   "threshold": 0.81,
+   "bets": 36,
+   "wins": 33,
+   "win_rate": 0.9167,
+   "avg_needed": 0.8948,
+   "profit": 8.2011,
+   "roi": 0.0228
+  },
+  {
+   "threshold": 0.82,
+   "bets": 30,
+   "wins": 29,
+   "win_rate": 0.9667,
+   "avg_needed": 0.9039,
+   "profit": 21.0865,
+   "roi": 0.0703
+  },
+  {
+   "threshold": 0.83,
+   "bets": 28,
+   "wins": 27,
+   "win_rate": 0.9643,
+   "avg_needed": 0.9071,
+   "profit": 17.8198,
+   "roi": 0.0636
+  },
+  {
+   "threshold": 0.84,
+   "bets": 25,
+   "wins": 24,
+   "win_rate": 0.96,
+   "avg_needed": 0.9116,
+   "profit": 13.3143,
+   "roi": 0.0533
+  },
+  {
+   "threshold": 0.85,
+   "bets": 24,
+   "wins": 23,
+   "win_rate": 0.9583,
+   "avg_needed": 0.9129,
+   "profit": 11.981,
+   "roi": 0.0499
+  },
+  {
+   "threshold": 0.86,
+   "bets": 22,
+   "wins": 21,
+   "win_rate": 0.9545,
+   "avg_needed": 0.915,
+   "profit": 9.481,
+   "roi": 0.0431
+  },
+  {
+   "threshold": 0.87,
+   "bets": 15,
+   "wins": 14,
+   "win_rate": 0.9333,
+   "avg_needed": 0.9208,
+   "profit": 1.9371,
+   "roi": 0.0129
+  },
+  {
+   "threshold": 0.88,
+   "bets": 6,
+   "wins": 6,
+   "win_rate": 1.0,
+   "avg_needed": 0.9351,
+   "profit": 4.1709,
+   "roi": 0.0695
+  },
+  {
+   "threshold": 0.89,
+   "bets": 5,
+   "wins": 5,
+   "win_rate": 1.0,
+   "avg_needed": 0.9375,
+   "profit": 3.3375,
+   "roi": 0.0668
+  },
+  {
+   "threshold": 0.9,
+   "bets": 3,
+   "wins": 3,
+   "win_rate": 1.0,
+   "avg_needed": 0.9417,
+   "profit": 1.8561,
+   "roi": 0.0619
+  },
+  {
+   "threshold": 0.91,
+   "bets": 0,
+   "wins": 0,
+   "win_rate": NaN,
+   "avg_needed": NaN,
+   "profit": 0.0,
+   "roi": NaN
+  },
+  {
+   "threshold": 0.92,
+   "bets": 0,
+   "wins": 0,
+   "win_rate": NaN,
+   "avg_needed": NaN,
+   "profit": 0.0,
+   "roi": NaN
+  },
+  {
+   "threshold": 0.93,
+   "bets": 0,
+   "wins": 0,
+   "win_rate": NaN,
+   "avg_needed": NaN,
+   "profit": 0.0,
+   "roi": NaN
+  },
+  {
+   "threshold": 0.94,
+   "bets": 0,
+   "wins": 0,
+   "win_rate": NaN,
+   "avg_needed": NaN,
+   "profit": 0.0,
+   "roi": NaN
+  },
+  {
+   "threshold": 0.95,
+   "bets": 0,
+   "wins": 0,
+   "win_rate": NaN,
+   "avg_needed": NaN,
+   "profit": 0.0,
+   "roi": NaN
+  }
+ ],
+ "2026 so far": [
+  {
+   "threshold": 0.5,
+   "bets": 149,
+   "wins": 101,
+   "win_rate": 0.6779,
+   "avg_needed": 0.6812,
+   "profit": 5.9422,
+   "roi": 0.004
+  },
+  {
+   "threshold": 0.51,
+   "bets": 144,
+   "wins": 97,
+   "win_rate": 0.6736,
+   "avg_needed": 0.6865,
+   "profit": -19.772,
+   "roi": -0.0137
+  },
+  {
+   "threshold": 0.52,
+   "bets": 140,
+   "wins": 96,
+   "win_rate": 0.6857,
+   "avg_needed": 0.6907,
+   "profit": 1.7534,
+   "roi": 0.0013
+  },
+  {
+   "threshold": 0.53,
+   "bets": 139,
+   "wins": 96,
+   "win_rate": 0.6906,
+   "avg_needed": 0.6918,
+   "profit": 11.7534,
+   "roi": 0.0085
+  },
+  {
+   "threshold": 0.54,
+   "bets": 135,
+   "wins": 95,
+   "win_rate": 0.7037,
+   "avg_needed": 0.6958,
+   "profit": 33.7534,
+   "roi": 0.025
+  },
+  {
+   "threshold": 0.55,
+   "bets": 131,
+   "wins": 91,
+   "win_rate": 0.6947,
+   "avg_needed": 0.6998,
+   "profit": 2.9842,
+   "roi": 0.0023
+  },
+  {
+   "threshold": 0.56,
+   "bets": 129,
+   "wins": 91,
+   "win_rate": 0.7054,
+   "avg_needed": 0.7017,
+   "profit": 22.9842,
+   "roi": 0.0178
+  },
+  {
+   "threshold": 0.57,
+   "bets": 125,
+   "wins": 88,
+   "win_rate": 0.704,
+   "avg_needed": 0.7054,
+   "profit": 11.8574,
+   "roi": 0.0095
+  },
+  {
+   "threshold": 0.58,
+   "bets": 119,
+   "wins": 86,
+   "win_rate": 0.7227,
+   "avg_needed": 0.7109,
+   "profit": 38.3439,
+   "roi": 0.0322
+  },
+  {
+   "threshold": 0.59,
+   "bets": 112,
+   "wins": 82,
+   "win_rate": 0.7321,
+   "avg_needed": 0.7173,
+   "profit": 42.5374,
+   "roi": 0.038
+  },
+  {
+   "threshold": 0.6,
+   "bets": 96,
+   "wins": 70,
+   "win_rate": 0.7292,
+   "avg_needed": 0.7334,
+   "profit": 8.9096,
+   "roi": 0.0093
+  },
+  {
+   "threshold": 0.61,
+   "bets": 90,
+   "wins": 66,
+   "win_rate": 0.7333,
+   "avg_needed": 0.7402,
+   "profit": 5.5482,
+   "roi": 0.0062
+  },
+  {
+   "threshold": 0.62,
+   "bets": 85,
+   "wins": 63,
+   "win_rate": 0.7412,
+   "avg_needed": 0.7459,
+   "profit": -1.1184,
+   "roi": -0.0013
+  },
+  {
+   "threshold": 0.63,
+   "bets": 81,
+   "wins": 61,
+   "win_rate": 0.7531,
+   "avg_needed": 0.7507,
+   "profit": 8.0708,
+   "roi": 0.01
+  },
+  {
+   "threshold": 0.64,
+   "bets": 72,
+   "wins": 55,
+   "win_rate": 0.7639,
+   "avg_needed": 0.7619,
+   "profit": 7.1364,
+   "roi": 0.0099
+  },
+  {
+   "threshold": 0.65,
+   "bets": 70,
+   "wins": 53,
+   "win_rate": 0.7571,
+   "avg_needed": 0.7645,
+   "profit": -2.6197,
+   "roi": -0.0037
+  },
+  {
+   "threshold": 0.66,
+   "bets": 63,
+   "wins": 49,
+   "win_rate": 0.7778,
+   "avg_needed": 0.7733,
+   "profit": 9.0317,
+   "roi": 0.0143
+  },
+  {
+   "threshold": 0.67,
+   "bets": 51,
+   "wins": 40,
+   "win_rate": 0.7843,
+   "avg_needed": 0.7919,
+   "profit": -0.6784,
+   "roi": -0.0013
+  },
+  {
+   "threshold": 0.68,
+   "bets": 49,
+   "wins": 38,
+   "win_rate": 0.7755,
+   "avg_needed": 0.7955,
+   "profit": -9.0818,
+   "roi": -0.0185
+  },
+  {
+   "threshold": 0.69,
+   "bets": 48,
+   "wins": 37,
+   "win_rate": 0.7708,
+   "avg_needed": 0.7973,
+   "profit": -13.1634,
+   "roi": -0.0274
+  },
+  {
+   "threshold": 0.7,
+   "bets": 46,
+   "wins": 35,
+   "win_rate": 0.7609,
+   "avg_needed": 0.8004,
+   "profit": -20.7106,
+   "roi": -0.045
+  },
+  {
+   "threshold": 0.71,
+   "bets": 44,
+   "wins": 33,
+   "win_rate": 0.75,
+   "avg_needed": 0.8032,
+   "profit": -27.8165,
+   "roi": -0.0632
+  },
+  {
+   "threshold": 0.72,
+   "bets": 39,
+   "wins": 29,
+   "win_rate": 0.7436,
+   "avg_needed": 0.8104,
+   "profit": -31.3319,
+   "roi": -0.0803
+  },
+  {
+   "threshold": 0.73,
+   "bets": 37,
+   "wins": 27,
+   "win_rate": 0.7297,
+   "avg_needed": 0.8134,
+   "profit": -37.8364,
+   "roi": -0.1023
+  },
+  {
+   "threshold": 0.74,
+   "bets": 31,
+   "wins": 22,
+   "win_rate": 0.7097,
+   "avg_needed": 0.8228,
+   "profit": -43.221,
+   "roi": -0.1394
+  },
+  {
+   "threshold": 0.75,
+   "bets": 25,
+   "wins": 18,
+   "win_rate": 0.72,
+   "avg_needed": 0.8341,
+   "profit": -34.7336,
+   "roi": -0.1389
+  },
+  {
+   "threshold": 0.76,
+   "bets": 24,
+   "wins": 18,
+   "win_rate": 0.75,
+   "avg_needed": 0.836,
+   "profit": -24.7336,
+   "roi": -0.1031
+  },
+  {
+   "threshold": 0.77,
+   "bets": 21,
+   "wins": 15,
+   "win_rate": 0.7143,
+   "avg_needed": 0.8417,
+   "profit": -32.4284,
+   "roi": -0.1544
+  },
+  {
+   "threshold": 0.78,
+   "bets": 18,
+   "wins": 14,
+   "win_rate": 0.7778,
+   "avg_needed": 0.8477,
+   "profit": -14.8675,
+   "roi": -0.0826
+  },
+  {
+   "threshold": 0.79,
+   "bets": 14,
+   "wins": 11,
+   "win_rate": 0.7857,
+   "avg_needed": 0.8556,
+   "profit": -11.4609,
+   "roi": -0.0819
+  },
+  {
+   "threshold": 0.8,
+   "bets": 11,
+   "wins": 8,
+   "win_rate": 0.7273,
+   "avg_needed": 0.8633,
+   "profit": -17.7122,
+   "roi": -0.161
+  },
+  {
+   "threshold": 0.81,
+   "bets": 7,
+   "wins": 6,
+   "win_rate": 0.8571,
+   "avg_needed": 0.8763,
+   "profit": -1.5045,
+   "roi": -0.0215
+  },
+  {
+   "threshold": 0.82,
+   "bets": 6,
+   "wins": 5,
+   "win_rate": 0.8333,
+   "avg_needed": 0.8813,
+   "profit": -3.3226,
+   "roi": -0.0554
+  },
+  {
+   "threshold": 0.83,
+   "bets": 5,
+   "wins": 4,
+   "win_rate": 0.8,
+   "avg_needed": 0.8861,
+   "profit": -4.9893,
+   "roi": -0.0998
+  },
+  {
+   "threshold": 0.84,
+   "bets": 3,
+   "wins": 3,
+   "win_rate": 1.0,
+   "avg_needed": 0.8963,
+   "profit": 3.4722,
+   "roi": 0.1157
+  },
+  {
+   "threshold": 0.85,
+   "bets": 3,
+   "wins": 3,
+   "win_rate": 1.0,
+   "avg_needed": 0.8963,
+   "profit": 3.4722,
+   "roi": 0.1157
+  },
+  {
+   "threshold": 0.86,
+   "bets": 2,
+   "wins": 2,
+   "win_rate": 1.0,
+   "avg_needed": 0.9,
+   "profit": 2.2222,
+   "roi": 0.1111
+  },
+  {
+   "threshold": 0.87,
+   "bets": 0,
+   "wins": 0,
+   "win_rate": NaN,
+   "avg_needed": NaN,
+   "profit": 0.0,
+   "roi": NaN
+  },
+  {
+   "threshold": 0.88,
+   "bets": 0,
+   "wins": 0,
+   "win_rate": NaN,
+   "avg_needed": NaN,
+   "profit": 0.0,
+   "roi": NaN
+  },
+  {
+   "threshold": 0.89,
+   "bets": 0,
+   "wins": 0,
+   "win_rate": NaN,
+   "avg_needed": NaN,
+   "profit": 0.0,
+   "roi": NaN
+  },
+  {
+   "threshold": 0.9,
+   "bets": 0,
+   "wins": 0,
+   "win_rate": NaN,
+   "avg_needed": NaN,
+   "profit": 0.0,
+   "roi": NaN
+  },
+  {
+   "threshold": 0.91,
+   "bets": 0,
+   "wins": 0,
+   "win_rate": NaN,
+   "avg_needed": NaN,
+   "profit": 0.0,
+   "roi": NaN
+  },
+  {
+   "threshold": 0.92,
+   "bets": 0,
+   "wins": 0,
+   "win_rate": NaN,
+   "avg_needed": NaN,
+   "profit": 0.0,
+   "roi": NaN
+  },
+  {
+   "threshold": 0.93,
+   "bets": 0,
+   "wins": 0,
+   "win_rate": NaN,
+   "avg_needed": NaN,
+   "profit": 0.0,
+   "roi": NaN
+  },
+  {
+   "threshold": 0.94,
+   "bets": 0,
+   "wins": 0,
+   "win_rate": NaN,
+   "avg_needed": NaN,
+   "profit": 0.0,
+   "roi": NaN
+  },
+  {
+   "threshold": 0.95,
+   "bets": 0,
+   "wins": 0,
+   "win_rate": NaN,
+   "avg_needed": NaN,
+   "profit": 0.0,
+   "roi": NaN
+  }
+ ],
+ "2025-2026": [
+  {
+   "threshold": 0.5,
+   "bets": 433,
+   "wins": 288,
+   "win_rate": 0.6651,
+   "avg_needed": 0.6929,
+   "profit": -153.0413,
+   "roi": -0.0353
+  },
+  {
+   "threshold": 0.51,
+   "bets": 425,
+   "wins": 282,
+   "win_rate": 0.6635,
+   "avg_needed": 0.696,
+   "profit": -186.6127,
+   "roi": -0.0439
+  },
+  {
+   "threshold": 0.52,
+   "bets": 413,
+   "wins": 277,
+   "win_rate": 0.6707,
+   "avg_needed": 0.7007,
+   "profit": -159.6488,
+   "roi": -0.0387
+  },
+  {
+   "threshold": 0.53,
+   "bets": 399,
+   "wins": 270,
+   "win_rate": 0.6767,
+   "avg_needed": 0.706,
+   "profit": -147.7089,
+   "roi": -0.037
+  },
+  {
+   "threshold": 0.54,
+   "bets": 387,
+   "wins": 265,
+   "win_rate": 0.6848,
+   "avg_needed": 0.7107,
+   "profit": -117.7089,
+   "roi": -0.0304
+  },
+  {
+   "threshold": 0.55,
+   "bets": 379,
+   "wins": 260,
+   "win_rate": 0.686,
+   "avg_needed": 0.7138,
+   "profit": -126.1705,
+   "roi": -0.0333
+  },
+  {
+   "threshold": 0.56,
+   "bets": 370,
+   "wins": 258,
+   "win_rate": 0.6973,
+   "avg_needed": 0.7171,
+   "profit": -70.9853,
+   "roi": -0.0192
+  },
+  {
+   "threshold": 0.57,
+   "bets": 361,
+   "wins": 251,
+   "win_rate": 0.6953,
+   "avg_needed": 0.7204,
+   "profit": -100.2811,
+   "roi": -0.0278
+  },
+  {
+   "threshold": 0.58,
+   "bets": 337,
+   "wins": 237,
+   "win_rate": 0.7033,
+   "avg_needed": 0.7292,
+   "profit": -94.8756,
+   "roi": -0.0282
+  },
+  {
+   "threshold": 0.59,
+   "bets": 316,
+   "wins": 224,
+   "win_rate": 0.7089,
+   "avg_needed": 0.7373,
+   "profit": -98.7466,
+   "roi": -0.0312
+  },
+  {
+   "threshold": 0.6,
+   "bets": 286,
+   "wins": 202,
+   "win_rate": 0.7063,
+   "avg_needed": 0.7495,
+   "profit": -153.3591,
+   "roi": -0.0536
+  },
+  {
+   "threshold": 0.61,
+   "bets": 271,
+   "wins": 195,
+   "win_rate": 0.7196,
+   "avg_needed": 0.7559,
+   "profit": -114.0314,
+   "roi": -0.0421
+  },
+  {
+   "threshold": 0.62,
+   "bets": 260,
+   "wins": 191,
+   "win_rate": 0.7346,
+   "avg_needed": 0.7607,
+   "profit": -76.2536,
+   "roi": -0.0293
+  },
+  {
+   "threshold": 0.63,
+   "bets": 248,
+   "wins": 185,
+   "win_rate": 0.746,
+   "avg_needed": 0.7661,
+   "profit": -48.6861,
+   "roi": -0.0196
+  },
+  {
+   "threshold": 0.64,
+   "bets": 225,
+   "wins": 167,
+   "win_rate": 0.7422,
+   "avg_needed": 0.7768,
+   "profit": -91.1734,
+   "roi": -0.0405
+  },
+  {
+   "threshold": 0.65,
+   "bets": 213,
+   "wins": 158,
+   "win_rate": 0.7418,
+   "avg_needed": 0.7827,
+   "profit": -105.0759,
+   "roi": -0.0493
+  },
+  {
+   "threshold": 0.66,
+   "bets": 199,
+   "wins": 151,
+   "win_rate": 0.7588,
+   "avg_needed": 0.7896,
+   "profit": -67.186,
+   "roi": -0.0338
+  },
+  {
+   "threshold": 0.67,
+   "bets": 180,
+   "wins": 138,
+   "win_rate": 0.7667,
+   "avg_needed": 0.7997,
+   "profit": -64.5773,
+   "roi": -0.0359
+  },
+  {
+   "threshold": 0.68,
+   "bets": 175,
+   "wins": 133,
+   "win_rate": 0.76,
+   "avg_needed": 0.8024,
+   "profit": -85.5857,
+   "roi": -0.0489
+  },
+  {
+   "threshold": 0.69,
+   "bets": 163,
+   "wins": 125,
+   "win_rate": 0.7669,
+   "avg_needed": 0.8091,
+   "profit": -77.8306,
+   "roi": -0.0477
+  },
+  {
+   "threshold": 0.7,
+   "bets": 152,
+   "wins": 120,
+   "win_rate": 0.7895,
+   "avg_needed": 0.8153,
+   "profit": -36.8009,
+   "roi": -0.0242
+  },
+  {
+   "threshold": 0.71,
+   "bets": 140,
+   "wins": 111,
+   "win_rate": 0.7929,
+   "avg_needed": 0.8221,
+   "profit": -39.2297,
+   "roi": -0.028
+  },
+  {
+   "threshold": 0.72,
+   "bets": 130,
+   "wins": 102,
+   "win_rate": 0.7846,
+   "avg_needed": 0.8279,
+   "profit": -59.8013,
+   "roi": -0.046
+  },
+  {
+   "threshold": 0.73,
+   "bets": 122,
+   "wins": 94,
+   "win_rate": 0.7705,
+   "avg_needed": 0.8328,
+   "profit": -85.8193,
+   "roi": -0.0703
+  },
+  {
+   "threshold": 0.74,
+   "bets": 115,
+   "wins": 88,
+   "win_rate": 0.7652,
+   "avg_needed": 0.8369,
+   "profit": -94.2808,
+   "roi": -0.082
+  },
+  {
+   "threshold": 0.75,
+   "bets": 101,
+   "wins": 79,
+   "win_rate": 0.7822,
+   "avg_needed": 0.8453,
+   "profit": -80.1655,
+   "roi": -0.0794
+  },
+  {
+   "threshold": 0.76,
+   "bets": 91,
+   "wins": 73,
+   "win_rate": 0.8022,
+   "avg_needed": 0.8516,
+   "profit": -56.2415,
+   "roi": -0.0618
+  },
+  {
+   "threshold": 0.77,
+   "bets": 79,
+   "wins": 63,
+   "win_rate": 0.7975,
+   "avg_needed": 0.8599,
+   "profit": -61.8577,
+   "roi": -0.0783
+  },
+  {
+   "threshold": 0.78,
+   "bets": 71,
+   "wins": 60,
+   "win_rate": 0.8451,
+   "avg_needed": 0.8658,
+   "profit": -19.0026,
+   "roi": -0.0268
+  },
+  {
+   "threshold": 0.79,
+   "bets": 58,
+   "wins": 51,
+   "win_rate": 0.8793,
+   "avg_needed": 0.8764,
+   "profit": 0.9924,
+   "roi": 0.0017
+  },
+  {
+   "threshold": 0.8,
+   "bets": 48,
+   "wins": 42,
+   "win_rate": 0.875,
+   "avg_needed": 0.8865,
+   "profit": -7.642,
+   "roi": -0.0159
+  },
+  {
+   "threshold": 0.81,
+   "bets": 43,
+   "wins": 39,
+   "win_rate": 0.907,
+   "avg_needed": 0.8918,
+   "profit": 6.6966,
+   "roi": 0.0156
+  },
+  {
+   "threshold": 0.82,
+   "bets": 36,
+   "wins": 34,
+   "win_rate": 0.9444,
+   "avg_needed": 0.9002,
+   "profit": 17.7638,
+   "roi": 0.0493
+  },
+  {
+   "threshold": 0.83,
+   "bets": 33,
+   "wins": 31,
+   "win_rate": 0.9394,
+   "avg_needed": 0.9039,
+   "profit": 12.8305,
+   "roi": 0.0389
+  },
+  {
+   "threshold": 0.84,
+   "bets": 28,
+   "wins": 27,
+   "win_rate": 0.9643,
+   "avg_needed": 0.91,
+   "profit": 16.7865,
+   "roi": 0.06
+  },
+  {
+   "threshold": 0.85,
+   "bets": 27,
+   "wins": 26,
+   "win_rate": 0.963,
+   "avg_needed": 0.911,
+   "profit": 15.4532,
+   "roi": 0.0572
+  },
+  {
+   "threshold": 0.86,
+   "bets": 24,
+   "wins": 23,
+   "win_rate": 0.9583,
+   "avg_needed": 0.9138,
+   "profit": 11.7032,
+   "roi": 0.0488
+  },
+  {
+   "threshold": 0.87,
+   "bets": 15,
+   "wins": 14,
+   "win_rate": 0.9333,
+   "avg_needed": 0.9208,
+   "profit": 1.9371,
+   "roi": 0.0129
+  },
+  {
+   "threshold": 0.88,
+   "bets": 6,
+   "wins": 6,
+   "win_rate": 1.0,
+   "avg_needed": 0.9351,
+   "profit": 4.1709,
+   "roi": 0.0695
+  },
+  {
+   "threshold": 0.89,
+   "bets": 5,
+   "wins": 5,
+   "win_rate": 1.0,
+   "avg_needed": 0.9375,
+   "profit": 3.3375,
+   "roi": 0.0668
+  },
+  {
+   "threshold": 0.9,
+   "bets": 3,
+   "wins": 3,
+   "win_rate": 1.0,
+   "avg_needed": 0.9417,
+   "profit": 1.8561,
+   "roi": 0.0619
+  },
+  {
+   "threshold": 0.91,
+   "bets": 0,
+   "wins": 0,
+   "win_rate": NaN,
+   "avg_needed": NaN,
+   "profit": 0.0,
+   "roi": NaN
+  },
+  {
+   "threshold": 0.92,
+   "bets": 0,
+   "wins": 0,
+   "win_rate": NaN,
+   "avg_needed": NaN,
+   "profit": 0.0,
+   "roi": NaN
+  },
+  {
+   "threshold": 0.93,
+   "bets": 0,
+   "wins": 0,
+   "win_rate": NaN,
+   "avg_needed": NaN,
+   "profit": 0.0,
+   "roi": NaN
+  },
+  {
+   "threshold": 0.94,
+   "bets": 0,
+   "wins": 0,
+   "win_rate": NaN,
+   "avg_needed": NaN,
+   "profit": 0.0,
+   "roi": NaN
+  },
+  {
+   "threshold": 0.95,
+   "bets": 0,
+   "wins": 0,
+   "win_rate": NaN,
+   "avg_needed": NaN,
+   "profit": 0.0,
+   "roi": NaN
+  }
+ ],
+ "2024": [
+  {
+   "threshold": 0.5,
+   "bets": 284,
+   "wins": 201,
+   "win_rate": 0.7077,
+   "avg_needed": 0.6821,
+   "profit": 106.7308,
+   "roi": 0.0376
+  },
+  {
+   "threshold": 0.51,
+   "bets": 281,
+   "wins": 200,
+   "win_rate": 0.7117,
+   "avg_needed": 0.6837,
+   "profit": 117.8022,
+   "roi": 0.0419
+  },
+  {
+   "threshold": 0.52,
+   "bets": 271,
+   "wins": 196,
+   "win_rate": 0.7232,
+   "avg_needed": 0.6891,
+   "profit": 143.6828,
+   "roi": 0.053
+  },
+  {
+   "threshold": 0.53,
+   "bets": 261,
+   "wins": 190,
+   "win_rate": 0.728,
+   "avg_needed": 0.6945,
+   "profit": 134.2293,
+   "roi": 0.0514
+  },
+  {
+   "threshold": 0.54,
+   "bets": 256,
+   "wins": 186,
+   "win_rate": 0.7266,
+   "avg_needed": 0.6972,
+   "profit": 112.2293,
+   "roi": 0.0438
+  },
+  {
+   "threshold": 0.55,
+   "bets": 248,
+   "wins": 182,
+   "win_rate": 0.7339,
+   "avg_needed": 0.7015,
+   "profit": 121.4601,
+   "roi": 0.049
+  },
+  {
+   "threshold": 0.56,
+   "bets": 238,
+   "wins": 179,
+   "win_rate": 0.7521,
+   "avg_needed": 0.7068,
+   "profit": 169.2378,
+   "roi": 0.0711
+  },
+  {
+   "threshold": 0.57,
+   "bets": 226,
+   "wins": 174,
+   "win_rate": 0.7699,
+   "avg_needed": 0.7132,
+   "profit": 204.0266,
+   "roi": 0.0903
+  },
+  {
+   "threshold": 0.58,
+   "bets": 215,
+   "wins": 164,
+   "win_rate": 0.7628,
+   "avg_needed": 0.7192,
+   "profit": 146.459,
+   "roi": 0.0681
+  },
+  {
+   "threshold": 0.59,
+   "bets": 201,
+   "wins": 153,
+   "win_rate": 0.7612,
+   "avg_needed": 0.7269,
+   "profit": 105.4913,
+   "roi": 0.0525
+  },
+  {
+   "threshold": 0.6,
+   "bets": 184,
+   "wins": 144,
+   "win_rate": 0.7826,
+   "avg_needed": 0.7368,
+   "profit": 130.3819,
+   "roi": 0.0709
+  },
+  {
+   "threshold": 0.61,
+   "bets": 168,
+   "wins": 132,
+   "win_rate": 0.7857,
+   "avg_needed": 0.7467,
+   "profit": 100.634,
+   "roi": 0.0599
+  },
+  {
+   "threshold": 0.62,
+   "bets": 160,
+   "wins": 125,
+   "win_rate": 0.7812,
+   "avg_needed": 0.7519,
+   "profit": 71.7451,
+   "roi": 0.0448
+  },
+  {
+   "threshold": 0.63,
+   "bets": 157,
+   "wins": 122,
+   "win_rate": 0.7771,
+   "avg_needed": 0.7539,
+   "profit": 55.5289,
+   "roi": 0.0354
+  },
+  {
+   "threshold": 0.64,
+   "bets": 141,
+   "wins": 110,
+   "win_rate": 0.7801,
+   "avg_needed": 0.7645,
+   "profit": 33.9759,
+   "roi": 0.0241
+  },
+  {
+   "threshold": 0.65,
+   "bets": 137,
+   "wins": 108,
+   "win_rate": 0.7883,
+   "avg_needed": 0.7672,
+   "profit": 44.2198,
+   "roi": 0.0323
+  },
+  {
+   "threshold": 0.66,
+   "bets": 132,
+   "wins": 106,
+   "win_rate": 0.803,
+   "avg_needed": 0.7703,
+   "profit": 65.0455,
+   "roi": 0.0493
+  },
+  {
+   "threshold": 0.67,
+   "bets": 118,
+   "wins": 92,
+   "win_rate": 0.7797,
+   "avg_needed": 0.7792,
+   "profit": 3.5501,
+   "roi": 0.003
+  },
+  {
+   "threshold": 0.68,
+   "bets": 113,
+   "wins": 87,
+   "win_rate": 0.7699,
+   "avg_needed": 0.7825,
+   "profit": -17.4583,
+   "roi": -0.0154
+  },
+  {
+   "threshold": 0.69,
+   "bets": 102,
+   "wins": 79,
+   "win_rate": 0.7745,
+   "avg_needed": 0.7901,
+   "profit": -19.6215,
+   "roi": -0.0192
+  },
+  {
+   "threshold": 0.7,
+   "bets": 92,
+   "wins": 72,
+   "win_rate": 0.7826,
+   "avg_needed": 0.7973,
+   "profit": -16.4462,
+   "roi": -0.0179
+  },
+  {
+   "threshold": 0.71,
+   "bets": 84,
+   "wins": 65,
+   "win_rate": 0.7738,
+   "avg_needed": 0.8033,
+   "profit": -31.5741,
+   "roi": -0.0376
+  },
+  {
+   "threshold": 0.72,
+   "bets": 72,
+   "wins": 55,
+   "win_rate": 0.7639,
+   "avg_needed": 0.8128,
+   "profit": -45.5941,
+   "roi": -0.0633
+  },
+  {
+   "threshold": 0.73,
+   "bets": 66,
+   "wins": 51,
+   "win_rate": 0.7727,
+   "avg_needed": 0.818,
+   "profit": -38.5502,
+   "roi": -0.0584
+  },
+  {
+   "threshold": 0.74,
+   "bets": 60,
+   "wins": 47,
+   "win_rate": 0.7833,
+   "avg_needed": 0.8234,
+   "profit": -30.8579,
+   "roi": -0.0514
+  },
+  {
+   "threshold": 0.75,
+   "bets": 48,
+   "wins": 37,
+   "win_rate": 0.7708,
+   "avg_needed": 0.8354,
+   "profit": -39.9322,
+   "roi": -0.0832
+  },
+  {
+   "threshold": 0.76,
+   "bets": 38,
+   "wins": 31,
+   "win_rate": 0.8158,
+   "avg_needed": 0.8481,
+   "profit": -16.3767,
+   "roi": -0.0431
+  },
+  {
+   "threshold": 0.77,
+   "bets": 35,
+   "wins": 29,
+   "win_rate": 0.8286,
+   "avg_needed": 0.853,
+   "profit": -11.6398,
+   "roi": -0.0333
+  },
+  {
+   "threshold": 0.78,
+   "bets": 26,
+   "wins": 23,
+   "win_rate": 0.8846,
+   "avg_needed": 0.8685,
+   "profit": 4.2367,
+   "roi": 0.0163
+  },
+  {
+   "threshold": 0.79,
+   "bets": 24,
+   "wins": 22,
+   "win_rate": 0.9167,
+   "avg_needed": 0.8727,
+   "profit": 11.9639,
+   "roi": 0.0498
+  },
+  {
+   "threshold": 0.8,
+   "bets": 22,
+   "wins": 20,
+   "win_rate": 0.9091,
+   "avg_needed": 0.8765,
+   "profit": 7.9021,
+   "roi": 0.0359
+  },
+  {
+   "threshold": 0.81,
+   "bets": 16,
+   "wins": 15,
+   "win_rate": 0.9375,
+   "avg_needed": 0.8902,
+   "profit": 8.3945,
+   "roi": 0.0525
+  },
+  {
+   "threshold": 0.82,
+   "bets": 12,
+   "wins": 11,
+   "win_rate": 0.9167,
+   "avg_needed": 0.9044,
+   "profit": 1.2009,
+   "roi": 0.01
+  },
+  {
+   "threshold": 0.83,
+   "bets": 11,
+   "wins": 11,
+   "win_rate": 1.0,
+   "avg_needed": 0.9083,
+   "profit": 11.2009,
+   "roi": 0.1018
+  },
+  {
+   "threshold": 0.84,
+   "bets": 11,
+   "wins": 11,
+   "win_rate": 1.0,
+   "avg_needed": 0.9083,
+   "profit": 11.2009,
+   "roi": 0.1018
+  },
+  {
+   "threshold": 0.85,
+   "bets": 9,
+   "wins": 9,
+   "win_rate": 1.0,
+   "avg_needed": 0.9148,
+   "profit": 8.439,
+   "roi": 0.0938
+  },
+  {
+   "threshold": 0.86,
+   "bets": 7,
+   "wins": 7,
+   "win_rate": 1.0,
+   "avg_needed": 0.9222,
+   "profit": 5.939,
+   "roi": 0.0848
+  },
+  {
+   "threshold": 0.87,
+   "bets": 5,
+   "wins": 5,
+   "win_rate": 1.0,
+   "avg_needed": 0.9292,
+   "profit": 3.8337,
+   "roi": 0.0767
+  },
+  {
+   "threshold": 0.88,
+   "bets": 3,
+   "wins": 3,
+   "win_rate": 1.0,
+   "avg_needed": 0.9413,
+   "profit": 1.8813,
+   "roi": 0.0627
+  },
+  {
+   "threshold": 0.89,
+   "bets": 2,
+   "wins": 2,
+   "win_rate": 1.0,
+   "avg_needed": 0.9537,
+   "profit": 0.9722,
+   "roi": 0.0486
+  },
+  {
+   "threshold": 0.9,
+   "bets": 2,
+   "wins": 2,
+   "win_rate": 1.0,
+   "avg_needed": 0.9537,
+   "profit": 0.9722,
+   "roi": 0.0486
+  },
+  {
+   "threshold": 0.91,
+   "bets": 2,
+   "wins": 2,
+   "win_rate": 1.0,
+   "avg_needed": 0.9537,
+   "profit": 0.9722,
+   "roi": 0.0486
+  },
+  {
+   "threshold": 0.92,
+   "bets": 1,
+   "wins": 1,
+   "win_rate": 1.0,
+   "avg_needed": 0.96,
+   "profit": 0.4167,
+   "roi": 0.0417
+  },
+  {
+   "threshold": 0.93,
+   "bets": 0,
+   "wins": 0,
+   "win_rate": NaN,
+   "avg_needed": NaN,
+   "profit": 0.0,
+   "roi": NaN
+  },
+  {
+   "threshold": 0.94,
+   "bets": 0,
+   "wins": 0,
+   "win_rate": NaN,
+   "avg_needed": NaN,
+   "profit": 0.0,
+   "roi": NaN
+  },
+  {
+   "threshold": 0.95,
+   "bets": 0,
+   "wins": 0,
+   "win_rate": NaN,
+   "avg_needed": NaN,
+   "profit": 0.0,
+   "roi": NaN
+  }
+ ],
+ "walk_forward": [
+  {
+   "season": 2018,
+   "threshold_chosen": 0.7,
+   "bets": 97,
+   "profit": -11.998658532709264,
+   "roi": -0.012369751064648726
+  },
+  {
+   "season": 2019,
+   "threshold_chosen": 0.68,
+   "bets": 116,
+   "profit": -0.12970938801936782,
+   "roi": -0.00011181843794773087
+  },
+  {
+   "season": 2020,
+   "threshold_chosen": 0.68,
+   "bets": 126,
+   "profit": 67.44288666102943,
+   "roi": 0.05352610052462654
+  },
+  {
+   "season": 2021,
+   "threshold_chosen": 0.67,
+   "bets": 142,
+   "profit": -89.47618782481923,
+   "roi": -0.06301139987663326
+  },
+  {
+   "season": 2022,
+   "threshold_chosen": 0.69,
+   "bets": 95,
+   "profit": 19.016937419208055,
+   "roi": 0.02001782886232427
+  },
+  {
+   "season": 2023,
+   "threshold_chosen": 0.71,
+   "bets": 77,
+   "profit": -56.30901691383144,
+   "roi": -0.07312859339458629
+  },
+  {
+   "season": 2024,
+   "threshold_chosen": 0.71,
+   "bets": 84,
+   "profit": -31.57414802868212,
+   "roi": -0.03758827146271681
+  },
+  {
+   "season": 2025,
+   "threshold_chosen": 0.66,
+   "bets": 136,
+   "profit": -76.2176638049132,
+   "roi": -0.05604239985655383
+  },
+  {
+   "season": 2026,
+   "threshold_chosen": 0.71,
+   "bets": 44,
+   "profit": -27.816506068741564,
+   "roi": -0.06321933197441265
+  }
+ ],
+ "buckets": [
+  {
+   "bucket": "(0.499, 0.55]",
+   "games": 385,
+   "win_rate": 0.5117,
+   "market_said": 0.5262,
+   "profit": -205.1962,
+   "roi": -0.0533
+  },
+  {
+   "bucket": "(0.55, 0.6]",
+   "games": 551,
+   "win_rate": 0.5826,
+   "market_said": 0.5757,
+   "profit": -84.3357,
+   "roi": -0.0153
+  },
+  {
+   "bucket": "(0.6, 0.65]",
+   "games": 546,
+   "win_rate": 0.5952,
+   "market_said": 0.6252,
+   "profit": -401.1991,
+   "roi": -0.0735
+  },
+  {
+   "bucket": "(0.65, 0.7]",
+   "games": 422,
+   "win_rate": 0.6754,
+   "market_said": 0.6768,
+   "profit": -130.8707,
+   "roi": -0.031
+  },
+  {
+   "bucket": "(0.7, 0.75]",
+   "games": 399,
+   "win_rate": 0.7619,
+   "market_said": 0.7258,
+   "profit": 89.7498,
+   "roi": 0.0225
+  },
+  {
+   "bucket": "(0.75, 0.8]",
+   "games": 338,
+   "win_rate": 0.787,
+   "market_said": 0.775,
+   "profit": -47.0119,
+   "roi": -0.0139
+  },
+  {
+   "bucket": "(0.8, 0.85]",
+   "games": 136,
+   "win_rate": 0.8088,
+   "market_said": 0.8225,
+   "profit": -68.2458,
+   "roi": -0.0502
+  },
+  {
+   "bucket": "(0.85, 0.9]",
+   "games": 114,
+   "win_rate": 0.9035,
+   "market_said": 0.8712,
+   "profit": 2.3137,
+   "roi": 0.002
+  },
+  {
+   "bucket": "(0.9, 1.0]",
+   "games": 19,
+   "win_rate": 0.9474,
+   "market_said": 0.9123,
+   "profit": 1.2022,
+   "roi": 0.0063
+  }
+ ]
+}

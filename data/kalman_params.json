@@ -1,0 +1,8 @@
+{
+ "q_week": 0.5,
+ "q_season": 6.0,
+ "rho": 0.5,
+ "hfa": 1.2,
+ "sigma": 13.0,
+ "prior_var": 30.0
+}

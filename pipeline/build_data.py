@@ -8,11 +8,16 @@ Sources (all free, from nflverse):
   snap_counts          share of snaps each player plays  -> how important an injured player is
   weekly_rosters       ID map between the injury file and the snap file
 
-Output: data/features.parquet  (one row per game, every feature uses ONLY information
-        available before that game's week kicked off)
+Outputs (data/):
+  features.csv / .parquet     one row per game (2016-now, incl. upcoming), ~200 pregame features
+  team_ratings_weekly.csv     every team's opponent-adjusted ratings entering every week
+  team_game_metrics.csv       one row per team per game: EPA, success rate, explosives, red zone, ...
+Every feature uses ONLY information available before that game's week kicked off.
 """
-import os, sys, time, warnings
+import json, os, sys, time, warnings
 import numpy as np, pandas as pd
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import kalman
 warnings.filterwarnings("ignore")
 
 FIRST, LAST = 2016, 2026
@@ -302,10 +307,15 @@ def main():
     games = load_games()
     print(f"games: {len(games):,} ({games.played.sum():,} played)")
     tg, qb = team_game_metrics()
-    tg.to_parquet(f"{OUT}/team_game_metrics.parquet")
-    print("opponent-adjusted ratings (one ridge fit per week)...")
-    rat = opponent_adjusted_ratings(games, tg)
+    tg.to_parquet(f"{OUT}/team_game_metrics.parquet"); tg.round(4).to_csv(f"{OUT}/team_game_metrics.csv", index=False)
+    cfg = json.load(open(f"{OUT}/model_config.json")) if os.path.exists(f"{OUT}/model_config.json") else {}
+    halflife = float(os.environ.get("RATING_HALFLIFE", cfg.get("rating_halflife", 10.0)))
+    print(f"opponent-adjusted ratings, half-life {halflife:g} weeks")
+    rat = opponent_adjusted_ratings(games, tg, halflife=halflife)
+    rat.round(4).to_csv(f"{OUT}/team_ratings_weekly.csv", index=False)
     games = elo_ratings(games)
+    kp = json.load(open(f"{OUT}/kalman_params.json")) if os.path.exists(f"{OUT}/kalman_params.json") else None
+    games = kalman.add_features(games, kp)
     games = qb_ratings(games, qb)
     inj = injury_features()
 
@@ -334,7 +344,10 @@ def main():
         if a in games and b in games:
             games[f"diff_inj_{u}"] = games[a] - games[b]
     games["home_field"] = 1 - games.neutral
-    games.to_parquet(f"{OUT}/features.parquet")
+    dest = os.environ.get("FEATURES_OUT", f"{OUT}/features.parquet")
+    games.to_parquet(dest)
+    if "FEATURES_OUT" not in os.environ:
+        games.to_csv(f"{OUT}/features.csv", index=False)
     print(f"features: {games.shape[0]:,} games x {games.shape[1]} columns  ({time.time()-t0:.0f}s)")
 
 

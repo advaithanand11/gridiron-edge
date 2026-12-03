@@ -10,7 +10,9 @@ Then betting thresholds are CHOSEN on 2020-2022 and VERIFIED on 2023-2026 (never
 """
 import json, time
 import numpy as np, pandas as pd
-from model import Fundamental, fit_blend, blended_mean, OutcomePool, simulate, evaluate_bets
+import os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from model import Fundamental, fit_blend, blended_mean, OutcomePool, simulate, evaluate_bets, margin_to_prob, load_config
 
 FIRST_OOS, FIRST_BET = 2018, 2020
 SELECT = range(2020, 2023)         # seasons used to pick thresholds
@@ -62,7 +64,7 @@ def main(n_sims=4000):
             line = r.spread_line
             mu = blended_mean(r.mu_f, line, blend)
             bmu = blended_mean(boot[:, r.boot_idx], line, blend)
-            extra = blend["beta_se"] * abs(r.mu_f - line)
+            extra = blend["beta_se"] * abs(r.mu_f - line) if blend["beta"] > 0 else 0.0
             sims = simulate(mu, bmu, extra, line, r.total_line, pool, n=n_sims)
             rows.append({"game_id": r.game_id, "season": S, "week": r.week, "home_team": r.home_team, "away_team": r.away_team,
                          "home_margin": r.home_margin, "home_win": r.home_win, "spread_line": line, "mkt_p_home": r.mkt_p_home,
@@ -83,11 +85,12 @@ def main(n_sims=4000):
     def logloss(p): p = np.clip(p, 1e-4, 1 - 1e-4); return float(-np.mean(y * np.log(p) + (1 - y) * np.log(1 - p)))
     acc = {
         "n_games": int(len(g)),
-        "model_only_brier": brier(1 / (1 + np.exp(-g.mu_f / 6.5))),   # fundamentals alone, logistic on margin
+        "model_only_brier": brier(margin_to_prob(g.mu_f, load_config()["sigma"])),   # fundamentals alone, calibrated
         "blended_brier": brier(g.p_home_win.values), "market_brier": brier(g.mkt_p_home.values),
         "blended_logloss": logloss(g.p_home_win.values), "market_logloss": logloss(g.mkt_p_home.values),
         "blended_acc": float(np.mean((g.p_home_win > .5) == y)), "market_acc": float(np.mean((g.mkt_p_home > .5) == y)),
         "model_only_acc": float(np.mean((g.mu_f > 0) == y)),
+        "model_only_logloss": logloss(margin_to_prob(g.mu_f, load_config()["sigma"])),
         "model_only_mae": float(np.mean(np.abs(games.mu_f - games.home_margin))),
         "market_mae": float(np.mean(np.abs(games.spread_line - games.home_margin))),
         "blended_mae": float(np.mean(np.abs(games.mu - games.home_margin))),
@@ -127,13 +130,14 @@ def main(n_sims=4000):
         s = best[(best.kind == kind) & (best.ev > T)]
         by_season[kind] = {int(k): perf(v) for k, v in s.groupby("season")}
 
-    # cumulative units for the chart: chosen-threshold bets, flat 1 unit, on one shared week-by-week axis
-    weeks = games[["season", "week"]].drop_duplicates().sort_values(["season", "week"])
-    curves = {"label": [f"{a}-W{b}" for a, b in zip(weeks.season, weeks.week)]}
+    # cumulative units for the chart: chosen-threshold bets, flat 1 unit
+    curves = {}
     for kind in ["ML", "Spread"]:
         T = policy[kind]["ev_min"] or 0
-        s = best[(best.kind == kind) & (best.ev > T)].groupby(["season", "week"]).profit.sum()
-        curves[kind] = weeks.set_index(["season", "week"]).join(s).profit.fillna(0).cumsum().round(2).tolist()
+        s = best[(best.kind == kind) & (best.ev > T)].merge(games[["game_id", "season", "week"]], on=["game_id", "season", "week"])
+        s = s.sort_values(["season", "week"])
+        curves[kind] = {"label": [f"{a}-W{b}" for a, b in zip(s.season, s.week)], "units": s.profit.cumsum().round(2).tolist()}
+
     summary = {"accuracy": acc, "calibration": calib.round(3).to_dict("records"), "grid": grid, "policy": policy,
                "by_season": by_season, "curves": curves,
                "blends": {int(k): v for k, v in blends.items()}, "select_seasons": list(SELECT), "holdout_seasons": list(HOLDOUT)}

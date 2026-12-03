@@ -1,0 +1,42 @@
+{
+ "season": 2026,
+ "week": 13,
+ "run_ts": "2026-12-02 16:22:35",
+ "games": 14,
+ "injury_report": true,
+ "blend": {
+  "beta": 0.0,
+  "beta_raw": -0.09402931955413077,
+  "beta_se": 0.11069400530612783,
+  "n": 1861,
+  "intercept": 0.2030058379131181
+ },
+ "total_blend": {
+  "beta": 0.0,
+  "beta_raw": -0.04798320979840752,
+  "beta_se": 0.08957771233906542,
+  "n": 2395
+ },
+ "markets": {
+  "kalshi": "58 prices",
+  "polymarket": "176 prices",
+  "kalshi_lines": "1980 spread/total prices",
+  "sportsbooks": "2230 prices from 18 books; alternate lines + team totals skipped (fetched once every 6 days to stay in the free plan); 494 requests left this month",
+  "arbitrage": "13 found in 29 games",
+  "checked": "2026-12-02 16:22"
+ },
+ "config": {
+  "ridge_alpha": 3000.0,
+  "w_ridge": 0.7,
+  "gbm": {
+   "max_depth": 2,
+   "learning_rate": 0.03,
+   "max_iter": 150,
+   "min_samples_leaf": 80,
+   "l2_regularization": 1.0
+  },
+  "target_cap": 30,
+  "sigma": 11.25,
+  "rating_halflife": 10.0
+ }
+}

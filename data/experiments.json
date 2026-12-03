@@ -1,0 +1,240 @@
+{
+ "rows": [
+  {
+   "experiment": "Baseline: ridge + GBM, 37 features",
+   "note": "model from earlier this season",
+   "select": {
+    "games": 1372,
+    "mae": 10.277200368046563,
+    "brier": 0.22399666213851374,
+    "logloss": 0.6399016505883078,
+    "acc": 0.6336996336996337,
+    "beta": -0.07070331511760751,
+    "beta_se": 0.10012101609015729,
+    "vegas_mae": 9.855320699708455,
+    "vegas_brier": 0.21111638036390823,
+    "vegas_acc": 0.6527472527472528
+   },
+   "holdout": {
+    "games": 1023,
+    "mae": 10.04613549291693,
+    "brier": 0.21783677409569083,
+    "logloss": 0.6253465182116761,
+    "acc": 0.6503428011753183,
+    "beta": -0.09318407745422676,
+    "beta_se": 0.14172203437833164,
+    "vegas_mae": 9.728250244379277,
+    "vegas_brier": 0.2107469005528021,
+    "vegas_acc": 0.6816846229187071
+   }
+  },
+  {
+   "experiment": "+ Kalman state-space ratings",
+   "note": "Glickman & Stern style ratings",
+   "select": {
+    "games": 1372,
+    "mae": 10.257041634733712,
+    "brier": 0.22381725602494096,
+    "logloss": 0.6393780124092854,
+    "acc": 0.6285714285714286,
+    "beta": -0.0614288077154573,
+    "beta_se": 0.10046593896739864,
+    "vegas_mae": 9.855320699708455,
+    "vegas_brier": 0.21111638036390823,
+    "vegas_acc": 0.6527472527472528
+   },
+   "holdout": {
+    "games": 1023,
+    "mae": 10.041424598183985,
+    "brier": 0.217685370606796,
+    "logloss": 0.6248402786035094,
+    "acc": 0.6474045053868757,
+    "beta": -0.10040946557512584,
+    "beta_se": 0.14171966459514476,
+    "vegas_mae": 9.728250244379277,
+    "vegas_brier": 0.2107469005528021,
+    "vegas_acc": 0.6816846229187071
+   }
+  },
+  {
+   "experiment": "  half-life 6 weeks",
+   "note": "how fast old games fade",
+   "select": {
+    "games": 1372,
+    "mae": 10.269127091013466,
+    "brier": 0.22381595662280962,
+    "logloss": 0.6391181080455748,
+    "acc": 0.6293040293040293,
+    "beta": -0.03565694516188174,
+    "beta_se": 0.1004471353185058,
+    "vegas_mae": 9.855320699708455,
+    "vegas_brier": 0.21111638036390823,
+    "vegas_acc": 0.6527472527472528
+   },
+   "holdout": {
+    "games": 1023,
+    "mae": 10.075150809713957,
+    "brier": 0.21872184571451644,
+    "logloss": 0.6272904233813654,
+    "acc": 0.6562193927522038,
+    "beta": -0.16219266967598536,
+    "beta_se": 0.14071785796131103,
+    "vegas_mae": 9.728250244379277,
+    "vegas_brier": 0.2107469005528021,
+    "vegas_acc": 0.6816846229187071
+   }
+  },
+  {
+   "experiment": "  half-life 16 weeks",
+   "note": "how fast old games fade",
+   "select": {
+    "games": 1372,
+    "mae": 10.284931822804122,
+    "brier": 0.22400275090606683,
+    "logloss": 0.6404713856590734,
+    "acc": 0.6373626373626373,
+    "beta": -0.07737110134735596,
+    "beta_se": 0.09880821063518411,
+    "vegas_mae": 9.855320699708455,
+    "vegas_brier": 0.21111638036390823,
+    "vegas_acc": 0.6527472527472528
+   },
+   "holdout": {
+    "games": 1023,
+    "mae": 10.071191666176166,
+    "brier": 0.2175913074537798,
+    "logloss": 0.6247473212449886,
+    "acc": 0.653281096963761,
+    "beta": -0.06784260798514413,
+    "beta_se": 0.14158213182245655,
+    "vegas_mae": 9.728250244379277,
+    "vegas_brier": 0.2107469005528021,
+    "vegas_acc": 0.6816846229187071
+   }
+  },
+  {
+   "experiment": "+ tuned ridge, GBM and ensemble weight",
+   "note": "alpha 3000, GBM depth 2/150 trees, ridge weight 0.7",
+   "select": {
+    "games": 1372,
+    "mae": 10.122435506281178,
+    "brier": 0.22180351418733044,
+    "logloss": 0.6341515977425138,
+    "acc": 0.6417582417582418,
+    "beta": -0.020325756801037397,
+    "beta_se": 0.11791957213329636,
+    "vegas_mae": 9.855320699708455,
+    "vegas_brier": 0.21111638036390823,
+    "vegas_acc": 0.6527472527472528
+   },
+   "holdout": {
+    "games": 1023,
+    "mae": 10.02787990406393,
+    "brier": 0.21846723842324675,
+    "logloss": 0.6267081564887886,
+    "acc": 0.6562193927522038,
+    "beta": -0.2190862193197691,
+    "beta_se": 0.15823302638445777,
+    "vegas_mae": 9.728250244379277,
+    "vegas_brier": 0.2107469005528021,
+    "vegas_acc": 0.6816846229187071
+   }
+  },
+  {
+   "experiment": "+ calibrated probabilities (sigma 11.25)",
+   "note": "spread of outcomes chosen on 2018-22",
+   "select": {
+    "games": 1372,
+    "mae": 10.122435506281178,
+    "brier": 0.221290398829799,
+    "logloss": 0.6329225489326815,
+    "acc": 0.6417582417582418,
+    "beta": -0.020325756801037397,
+    "beta_se": 0.11791957213329636,
+    "vegas_mae": 9.855320699708455,
+    "vegas_brier": 0.21111638036390823,
+    "vegas_acc": 0.6527472527472528
+   },
+   "holdout": {
+    "games": 1023,
+    "mae": 10.02787990406393,
+    "brier": 0.2175688222966839,
+    "logloss": 0.6244459126963228,
+    "acc": 0.6562193927522038,
+    "beta": -0.2190862193197691,
+    "beta_se": 0.15823302638445777,
+    "vegas_mae": 9.728250244379277,
+    "vegas_brier": 0.2107469005528021,
+    "vegas_acc": 0.6816846229187071
+   }
+  },
+  {
+   "experiment": "Final: market-anchored blend",
+   "note": "Vegas line + beta x (model - line); beta learned from past seasons",
+   "select": {
+    "games": 838,
+    "mae": 9.750200570302825,
+    "brier": 0.21016772419060853,
+    "logloss": 0.6070114548682488,
+    "acc": 0.6522781774580336,
+    "beta": -3.329353715030728,
+    "beta_se": 3.644914401562848,
+    "vegas_mae": 9.747016706443913,
+    "vegas_brier": 0.20975318227618706,
+    "vegas_acc": 0.6522781774580336
+   },
+   "holdout": {
+    "games": 1023,
+    "mae": 9.728250244379277,
+    "brier": 0.2101338982675933,
+    "logloss": 0.607402587106217,
+    "acc": 0.6797257590597453,
+    "beta": NaN,
+    "beta_se": NaN,
+    "vegas_mae": 9.728250244379277,
+    "vegas_brier": 0.2107469005528021,
+    "vegas_acc": 0.6816846229187071
+   }
+  }
+ ],
+ "select_seasons": [
+  2018,
+  2022
+ ],
+ "holdout_seasons": [
+  2023,
+  2026
+ ],
+ "alpha_grid": {
+  "30.0": 10.294484551777426,
+  "100.0": 10.25943631600965,
+  "300.0": 10.20289304896032,
+  "1000.0": 10.136777998985432,
+  "3000.0": 10.134269888140714,
+  "10000.0": 10.288119151843626
+ },
+ "gbm_grid": {
+  "{\"max_depth\": 2, \"learning_rate\": 0.03, \"max_iter\": 150, \"min_samples_leaf\": 40, \"l2_regularization\": 1.0}": 10.220126066516114,
+  "{\"max_depth\": 2, \"learning_rate\": 0.03, \"max_iter\": 150, \"min_samples_leaf\": 80, \"l2_regularization\": 1.0}": 10.209262691495171,
+  "{\"max_depth\": 2, \"learning_rate\": 0.06, \"max_iter\": 150, \"min_samples_leaf\": 40, \"l2_regularization\": 1.0}": 10.299953448224514,
+  "{\"max_depth\": 2, \"learning_rate\": 0.06, \"max_iter\": 150, \"min_samples_leaf\": 80, \"l2_regularization\": 1.0}": 10.291653300220114,
+  "{\"max_depth\": 2, \"learning_rate\": 0.03, \"max_iter\": 300, \"min_samples_leaf\": 40, \"l2_regularization\": 1.0}": 10.284448891329266,
+  "{\"max_depth\": 2, \"learning_rate\": 0.03, \"max_iter\": 300, \"min_samples_leaf\": 80, \"l2_regularization\": 1.0}": 10.3038375069805,
+  "{\"max_depth\": 2, \"learning_rate\": 0.06, \"max_iter\": 300, \"min_samples_leaf\": 40, \"l2_regularization\": 1.0}": 10.447821129054834,
+  "{\"max_depth\": 2, \"learning_rate\": 0.06, \"max_iter\": 300, \"min_samples_leaf\": 80, \"l2_regularization\": 1.0}": 10.439311719065321,
+  "{\"max_depth\": 3, \"learning_rate\": 0.03, \"max_iter\": 150, \"min_samples_leaf\": 40, \"l2_regularization\": 1.0}": 10.257141120238296,
+  "{\"max_depth\": 3, \"learning_rate\": 0.03, \"max_iter\": 150, \"min_samples_leaf\": 80, \"l2_regularization\": 1.0}": 10.275167230047536,
+  "{\"max_depth\": 3, \"learning_rate\": 0.06, \"max_iter\": 150, \"min_samples_leaf\": 40, \"l2_regularization\": 1.0}": 10.462160258418846,
+  "{\"max_depth\": 3, \"learning_rate\": 0.06, \"max_iter\": 150, \"min_samples_leaf\": 80, \"l2_regularization\": 1.0}": 10.44395946876002,
+  "{\"max_depth\": 3, \"learning_rate\": 0.03, \"max_iter\": 300, \"min_samples_leaf\": 40, \"l2_regularization\": 1.0}": 10.402090273677626,
+  "{\"max_depth\": 3, \"learning_rate\": 0.03, \"max_iter\": 300, \"min_samples_leaf\": 80, \"l2_regularization\": 1.0}": 10.411139538681747,
+  "{\"max_depth\": 3, \"learning_rate\": 0.06, \"max_iter\": 300, \"min_samples_leaf\": 40, \"l2_regularization\": 1.0}": 10.687459285428922,
+  "{\"max_depth\": 3, \"learning_rate\": 0.06, \"max_iter\": 300, \"min_samples_leaf\": 80, \"l2_regularization\": 1.0}": 10.590150387747157
+ },
+ "weight_grid": {
+  "0.3": 10.154344219144969,
+  "0.5": 10.130917864311673,
+  "0.7": 10.122435506281178,
+  "0.85": 10.125157739784166
+ }
+}

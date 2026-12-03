@@ -1,0 +1,8 @@
+{
+ "kalshi": "58 prices",
+ "polymarket": "176 prices",
+ "kalshi_lines": "1980 spread/total prices",
+ "sportsbooks": "2230 prices from 18 books; alternate lines + team totals skipped (fetched once every 6 days to stay in the free plan); 494 requests left this month",
+ "arbitrage": "13 found in 29 games",
+ "checked": "2026-12-02 16:22"
+}
