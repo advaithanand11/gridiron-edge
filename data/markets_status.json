@@ -1,8 +1,8 @@
 {
- "kalshi": "62 prices",
- "polymarket": "196 prices",
- "kalshi_lines": "2159 spread/total prices",
+ "kalshi": "no prices (site unreachable or no open games)",
+ "polymarket": "no prices (site unreachable or no open games)",
+ "kalshi_lines": "0 spread/total prices",
  "sportsbooks": "no ODDS_API_KEY set",
- "arbitrage": "8 found in 31 games",
- "checked": "2026-12-09 01:09"
+ "arbitrage": "0 found in 0 games",
+ "checked": "2026-12-13 06:44"
 }
