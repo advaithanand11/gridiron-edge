@@ -1,8 +1,8 @@
 {
  "season": 2026,
  "week": 14,
- "run_ts": "2026-12-13 06:44:35",
- "games": 14,
+ "run_ts": "2026-12-14 06:00:29",
+ "games": 1,
  "injury_report": true,
  "blend": {
   "beta": 0.0,
@@ -18,12 +18,12 @@
   "n": 2395
  },
  "markets": {
-  "kalshi": "no prices (site unreachable or no open games)",
-  "polymarket": "no prices (site unreachable or no open games)",
-  "kalshi_lines": "0 spread/total prices",
+  "kalshi": "34 prices",
+  "polymarket": "150 prices",
+  "kalshi_lines": "1529 spread/total prices",
   "sportsbooks": "no ODDS_API_KEY set",
-  "arbitrage": "0 found in 0 games",
-  "checked": "2026-12-13 06:44"
+  "arbitrage": "7 found in 33 games",
+  "checked": "2026-12-14 06:00"
  },
  "config": {
   "ridge_alpha": 3000.0,
