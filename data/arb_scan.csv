@@ -1,33 +1,33 @@
 game,total_cost,edge,profit_on_bankroll,leg1,stake1,leg2,stake2,guaranteed_payout,venues
-LAC vs SF,0.88,0.12,13.64,LAC @ Polymarket (best ask 0.160),18.18,SF @ Polymarket (best ask 0.720),81.82,113.64,2
-GB vs MIA,0.92,0.08,8.7,MIA @ Polymarket (best ask 0.120),13.04,GB @ Polymarket (best ask 0.800),86.96,108.7,2
-KC vs NE,0.93,0.07,7.53,NE @ Polymarket (best ask 0.170),18.28,KC @ Polymarket (best ask 0.760),81.72,107.53,2
-PHI vs SEA,0.93,0.07,7.53,PHI @ Polymarket (best ask 0.160),17.2,SEA @ Polymarket (best ask 0.770),82.8,107.53,2
-ATL vs WAS,0.96,0.04,4.17,ATL @ Polymarket (best ask 0.300),31.25,WAS @ Polymarket (best ask 0.660),68.75,104.17,2
-DEN vs LV,0.96,0.04,4.17,LV @ Polymarket (best ask 0.280),29.17,DEN @ Polymarket (best ask 0.680),70.83,104.17,2
-NO vs TB,0.96,0.04,4.17,NO @ Polymarket (best ask 0.280),29.17,TB @ Polymarket (best ask 0.680),70.83,104.17,2
-DAL vs LA,0.97,0.03,3.09,DAL @ Polymarket (best ask 0.360),37.11,LA @ Polymarket (best ask 0.610),62.89,103.09,2
-DET vs MIN,0.97,0.03,3.09,DET @ Polymarket (best ask 0.350),36.08,MIN @ Polymarket (best ask 0.620),63.92,103.09,2
-HOU vs JAX,0.98,0.02,2.04,JAX @ Polymarket (best ask 0.400),40.82,HOU @ Polymarket (best ask 0.580),59.18,102.04,2
-CAR vs CIN,0.98,0.02,2.04,CAR @ Polymarket (best ask 0.360),36.73,CIN @ Polymarket (best ask 0.620),63.27,102.04,2
-CLE vs NYG,0.99,0.01,1.01,CLE @ Polymarket (best ask 0.420),42.42,NYG @ Polymarket (best ask 0.570),57.58,101.01,2
-BAL vs PIT,0.99,0.01,1.01,BAL @ Polymarket (best ask 0.430),43.43,PIT @ Polymarket (best ask 0.560),56.57,101.01,2
-ARI vs NYJ,0.99,0.01,1.01,ARI @ Polymarket (best ask 0.350),35.35,NYJ @ Polymarket (best ask 0.640),64.65,101.01,2
+GB vs MIA,0.87,0.13,14.94,MIA @ Polymarket (best ask 0.120),13.79,GB @ Polymarket (best ask 0.750),86.21,114.94,2
+KC vs NE,0.88,0.12,13.64,NE @ Polymarket (best ask 0.160),18.18,KC @ Polymarket (best ask 0.720),81.82,113.64,2
+DEN vs LV,0.89,0.11,12.36,LV @ Polymarket (best ask 0.260),29.21,DEN @ Polymarket (best ask 0.630),70.79,112.36,2
+PHI vs SEA,0.9094,0.0906,9.96,PHI @ Kalshi (YES ask 0.16 + fee 0.009),18.63,SEA @ Polymarket (best ask 0.740),81.37,109.96,2
+ARI vs NYJ,0.93,0.07,7.53,ARI @ Polymarket (best ask 0.330),35.48,NYJ @ Polymarket (best ask 0.600),64.52,107.53,2
+ATL vs WAS,0.93,0.07,7.53,ATL @ Polymarket (best ask 0.310),33.33,WAS @ Polymarket (best ask 0.620),66.67,107.53,2
+NO vs TB,0.93,0.07,7.53,NO @ Polymarket (best ask 0.290),31.18,TB @ Polymarket (best ask 0.640),68.82,107.53,2
+HOU vs JAX,0.94,0.06,6.38,JAX @ Polymarket (best ask 0.350),37.23,HOU @ Polymarket (best ask 0.590),62.77,106.38,2
+DET vs MIN,0.95,0.05,5.26,DET @ Polymarket (best ask 0.350),36.84,MIN @ Polymarket (best ask 0.600),63.16,105.26,2
+DAL vs LA,0.96,0.04,4.17,DAL @ Polymarket (best ask 0.350),36.46,LA @ Polymarket (best ask 0.610),63.54,104.17,2
+CLE vs NYG,0.97,0.03,3.09,CLE @ Polymarket (best ask 0.420),43.3,NYG @ Polymarket (best ask 0.550),56.7,103.09,2
+CAR vs CIN,0.97,0.03,3.09,CAR @ Polymarket (best ask 0.370),38.14,CIN @ Polymarket (best ask 0.600),61.86,103.09,2
+BAL vs PIT,0.99,0.01,1.01,BAL @ Polymarket (best ask 0.440),44.44,PIT @ Polymarket (best ask 0.550),55.56,101.01,2
 IND vs TEN,1.0,0.0,0.0,TEN @ Polymarket (best ask 0.490),49.0,IND @ Polymarket (best ask 0.510),51.0,100.0,2
-BUF vs CHI,1.0,0.0,0.0,CHI @ Polymarket (best ask 0.410),41.0,BUF @ Polymarket (best ask 0.590),59.0,100.0,2
-CHI vs GB,1.035,-0.035,-3.38,GB @ Polymarket (best ask 0.330),31.88,CHI @ Kalshi (YES ask 0.69 + fee 0.015),68.12,96.62,2
-DAL vs JAX,1.0365,-0.0365,-3.52,DAL @ Kalshi (YES ask 0.38 + fee 0.016),38.25,JAX @ Polymarket (best ask 0.640),61.75,96.48,2
-HOU vs PHI,1.04,-0.04,-3.85,PHI @ Polymarket (best ask 0.290),27.88,HOU @ Polymarket (best ask 0.750),72.12,96.15,2
-CIN vs IND,1.0412,-0.0412,-3.96,IND @ Kalshi (YES ask 0.20 + fee 0.011),20.28,CIN @ Polymarket (best ask 0.830),79.72,96.04,2
-BAL vs CLE,1.0449,-0.0449,-4.3,CLE @ Kalshi (YES ask 0.48 + fee 0.017),47.61,BAL @ Kalshi (YES ask 0.53 + fee 0.017),52.39,95.7,2
-LA vs SEA,1.0459,-0.0459,-4.39,LA @ Kalshi (YES ask 0.35 + fee 0.016),34.99,SEA @ Polymarket (best ask 0.680),65.01,95.61,2
-ATL vs TB,1.0461,-0.0461,-4.41,ATL @ Kalshi (YES ask 0.36 + fee 0.016),35.95,TB @ Polymarket (best ask 0.670),64.05,95.59,2
-ARI vs NO,1.0468,-0.0468,-4.47,ARI @ Kalshi (YES ask 0.40 + fee 0.017),39.82,NO @ Polymarket (best ask 0.630),60.18,95.53,2
-BUF vs DEN,1.0471,-0.0471,-4.49,DEN @ Kalshi (YES ask 0.42 + fee 0.017),41.74,BUF @ Polymarket (best ask 0.610),58.26,95.51,2
-NE vs NYJ,1.0472,-0.0472,-4.51,NE @ Polymarket (best ask 0.470),44.88,NYJ @ Kalshi (YES ask 0.56 + fee 0.017),55.12,95.49,2
-CAR vs PIT,1.0473,-0.0473,-4.52,CAR @ Polymarket (best ask 0.480),45.83,PIT @ Kalshi (YES ask 0.55 + fee 0.017),54.17,95.48,2
-MIN vs WAS,1.0488,-0.0488,-4.65,WAS @ Kalshi (YES ask 0.30 + fee 0.015),30.01,MIN @ Kalshi (YES ask 0.72 + fee 0.014),69.99,95.35,2
-LAC vs MIA,1.053,-0.053,-5.03,MIA @ Kalshi (YES ask 0.39 + fee 0.017),38.62,LAC @ Kalshi (YES ask 0.63 + fee 0.016),61.38,94.97,2
-KC vs SF,1.0539,-0.0539,-5.11,KC @ Kalshi (YES ask 0.42 + fee 0.017),41.47,SF @ Kalshi (YES ask 0.60 + fee 0.017),58.53,94.89,2
-LV vs TEN,1.0543,-0.0543,-5.15,TEN @ Kalshi (YES ask 0.44 + fee 0.017),43.37,LV @ Kalshi (YES ask 0.58 + fee 0.017),56.63,94.85,2
-DET vs NYG,1.0544,-0.0544,-5.16,NYG @ Kalshi (YES ask 0.29 + fee 0.014),28.87,DET @ Polymarket (best ask 0.750),71.13,94.84,2
+NE vs NYJ,1.0073,-0.0073,-0.73,NE @ Kalshi (YES ask 0.45 + fee 0.017),46.39,NYJ @ Polymarket (best ask 0.540),53.61,99.27,2
+BUF vs DEN,1.01,-0.01,-0.99,DEN @ Polymarket (best ask 0.410),40.59,BUF @ Polymarket (best ask 0.600),59.41,99.01,2
+BUF vs CHI,1.01,-0.01,-0.99,CHI @ Polymarket (best ask 0.380),37.62,BUF @ Polymarket (best ask 0.630),62.38,99.01,2
+HOU vs PHI,1.02,-0.02,-1.96,PHI @ Polymarket (best ask 0.290),28.43,HOU @ Polymarket (best ask 0.730),71.57,98.04,2
+LA vs SEA,1.02,-0.02,-1.96,LA @ Polymarket (best ask 0.320),31.37,SEA @ Polymarket (best ask 0.700),68.63,98.04,2
+CHI vs GB,1.02,-0.02,-1.96,GB @ Polymarket (best ask 0.340),33.33,CHI @ Polymarket (best ask 0.680),66.67,98.04,2
+KC vs SF,1.0269,-0.0269,-2.62,KC @ Kalshi (YES ask 0.41 + fee 0.017),41.57,SF @ Polymarket (best ask 0.600),58.43,97.38,2
+CIN vs IND,1.03,-0.03,-2.91,IND @ Polymarket (best ask 0.210),20.39,CIN @ Polymarket (best ask 0.820),79.61,97.09,2
+ARI vs NO,1.0336,-0.0336,-3.25,ARI @ Kalshi (YES ask 0.40 + fee 0.017),40.33,NO @ Kalshi (YES ask 0.60 + fee 0.017),59.67,96.75,2
+DAL vs JAX,1.0361,-0.0361,-3.49,DAL @ Polymarket (best ask 0.380),36.68,JAX @ Kalshi (YES ask 0.64 + fee 0.016),63.32,96.51,2
+MIN vs WAS,1.0379,-0.0379,-3.65,WAS @ Kalshi (YES ask 0.28 + fee 0.014),28.34,MIN @ Kalshi (YES ask 0.73 + fee 0.014),71.66,96.35,2
+LV vs TEN,1.0471,-0.0471,-4.49,TEN @ Polymarket (best ask 0.450),42.98,LV @ Kalshi (YES ask 0.58 + fee 0.017),57.02,95.51,2
+BAL vs CLE,1.0475,-0.0475,-4.53,CLE @ Polymarket (best ask 0.520),49.64,BAL @ Kalshi (YES ask 0.51 + fee 0.017),50.36,95.47,2
+DET vs NYG,1.05,-0.05,-4.76,NYG @ Polymarket (best ask 0.300),28.57,DET @ Polymarket (best ask 0.750),71.43,95.24,2
+ATL vs TB,1.0518,-0.0518,-4.93,ATL @ Kalshi (YES ask 0.36 + fee 0.016),35.76,TB @ Kalshi (YES ask 0.66 + fee 0.016),64.24,95.07,2
+LAC vs MIA,1.0518,-0.0518,-4.93,MIA @ Kalshi (YES ask 0.36 + fee 0.016),35.76,LAC @ Kalshi (YES ask 0.66 + fee 0.016),64.24,95.07,2
+CAR vs PIT,1.0573,-0.0573,-5.42,CAR @ Polymarket (best ask 0.490),46.34,PIT @ Kalshi (YES ask 0.55 + fee 0.017),53.66,94.58,2
+BAL vs CIN,1.42,-0.42,-29.58,BAL @ Polymarket (best ask 0.440),30.99,CIN @ Polymarket (best ask 0.980),69.01,70.42,1
